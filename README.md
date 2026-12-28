@@ -84,7 +84,7 @@ Interactive club profiler with a searchable `Team` slicer, six club-level KPI ca
 * `Visuals/` - Supporting charts and reports
 * `Power_BI/European_Football.pbix` - Interactive Power BI Desktop report
 * `Power_BI/European_Football_Evolution.pdf` - Static 5-page PDF export
-* `Power_BI/Screenshots/` - High-resolution dashboard page images (`01`–`05`)
+* `Power_BI/Screenshots/` - High-resolution dashboard page images (`01`-`05`)
 * `requirements.txt` - Python dependencies
 
 To explore interactively, open `Power_BI/European_Football_Evolution.pbix` in Power BI Desktop (no external gateway required; use the **Team** dropdown search bar on Page 5 for quick club lookups).
