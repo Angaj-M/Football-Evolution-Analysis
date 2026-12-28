@@ -1,0 +1,11 @@
+﻿season,season_order,era,era_order,covid_flag
+15/16,1,Pre-COVID (15/16–19/20),1,Regular Season
+16/17,2,Pre-COVID (15/16–19/20),1,Regular Season
+17/18,3,Pre-COVID (15/16–19/20),1,Regular Season
+18/19,4,Pre-COVID (15/16–19/20),1,Regular Season
+19/20,5,Pre-COVID (15/16–19/20),1,Regular Season
+20/21,6,COVID Empty (20/21),2,COVID Season
+21/22,7,Post-COVID (21/22–24/25),3,Regular Season
+22/23,8,Post-COVID (21/22–24/25),3,Regular Season
+23/24,9,Post-COVID (21/22–24/25),3,Regular Season
+24/25,10,Post-COVID (21/22–24/25),3,Regular Season

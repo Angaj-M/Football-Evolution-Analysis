@@ -1,0 +1,21 @@
+# Virtual environment
+.venv/
+.venv-1/
+venv/
+env/
+
+# Jupyter & Python cache
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Accidental root virtualenv artifacts
+/Lib/
+/Scripts/
+/etc/
+/share/
