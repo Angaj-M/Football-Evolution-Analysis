@@ -69,7 +69,7 @@ Interactive club profiler with a searchable `Team` slicer, six club-level KPI ca
 
 * **Data Processing & Validation (Python / Jupyter):** Cleaned 10 seasons of match-level records, engineered era labels (`Pre-COVID 15/16–19/20`, `COVID Empty 20/21`, `Post-COVID 21/22–24/25`), and verified aggregations before loading.
 * **Relational Database (`european_football.db`):** SQLite database powering match-level and club-level views imported into Power BI.
-* **Power BI Semantic Model (`Power_BI/European_Football_Evolution.pbix`):**
+* **Power BI Semantic Model (`Power_BI/European_Football.pbix`):**
   * Dimension tables: `dim_league` (including custom `league_order` & `brand_color` hex codes), `dim_season` (`season_order` & `era_order`).
   * Fact tables: `matches_clean` (18,011 match rows for Pages 1-4) and `team_matches` (36,022 team-match rows for Page 5).
   * Organized `_Measures` table with **Match Metrics** and **Club Metrics** folders-all averages and percentages are match-weighted via `DIVIDE(...)` rather than averages of averages.
